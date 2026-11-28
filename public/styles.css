@@ -76,7 +76,8 @@ body::before {
   animation-delay: 1.2s;
 }
 
-.studio-footer {
+.studio-footer,
+.sound-toggle {
   animation: rise-from-dark 0.8s ease-out 1.35s backwards;
 }
 
@@ -349,8 +350,72 @@ h1 {
   color: var(--gold-bright);
 }
 
+.sound-toggle {
+  position: fixed;
+  top: clamp(0.75rem, 2vw, 1.25rem);
+  right: clamp(0.75rem, 2vw, 1.25rem);
+  z-index: 10;
+  padding: 0.5rem 0.8rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  border: 1px solid var(--border);
+  border-radius: 0.3rem;
+  color: var(--metal);
+  background: rgb(21 17 17 / 82%);
+  font: 700 0.68rem/1 "Cinzel", Georgia, serif;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition:
+    border-color 180ms ease,
+    color 180ms ease;
+}
+
+.sound-toggle[hidden] {
+  display: none;
+}
+
+.sound-toggle:hover {
+  border-color: var(--gold);
+  color: var(--gold-bright);
+}
+
+.sound-toggle:focus-visible {
+  outline: 3px solid var(--gold-bright);
+  outline-offset: 4px;
+  color: var(--gold-bright);
+}
+
+.sound-toggle[aria-pressed="true"] {
+  border-color: var(--gold);
+  color: var(--gold-bright);
+}
+
+.sound-icon {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.sound-icon path:first-child {
+  fill: currentColor;
+}
+
+.sound-waves {
+  opacity: 0.45;
+  transition: opacity 180ms ease;
+}
+
+.sound-toggle[aria-pressed="true"] .sound-waves {
+  opacity: 1;
+}
+
 @media (max-width: 40rem) {
   .splash {
+    padding-top: 3.5rem;
     justify-content: flex-start;
   }
 
@@ -424,7 +489,8 @@ h1 {
     background: CanvasText;
   }
 
-  .project {
+  .project,
+  .sound-toggle {
     border-color: LinkText;
   }
 }

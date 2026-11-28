@@ -25,8 +25,20 @@
   <link rel="icon" href="assets/emblem.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/cinzel-decorative-900.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="styles.css">
+  <script src="sound.js" defer></script>
 </head>
 <body>
+  <button class="sound-toggle" type="button" aria-pressed="false" hidden>
+    <svg class="sound-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false">
+      <path d="M4 9h4l5-4v14l-5-4H4z"/>
+      <path class="sound-waves" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/>
+    </svg>
+    <span>Sound</span>
+  </button>
+  <audio class="studio-sting" preload="none">
+    <source src="assets/audio/eldritch-logo.webm" type="audio/webm; codecs=opus">
+    <source src="assets/audio/eldritch-logo.m4a" type="audio/mp4; codecs=mp4a.40.2">
+  </audio>
   <main class="splash">
     <header class="identity">
       <img class="emblem" src="assets/emblem.svg" width="775" height="700" alt="Eldritch Game Studio emblem: a glowing red slit-pupil eye ringed by curling tentacles inside an arch">
