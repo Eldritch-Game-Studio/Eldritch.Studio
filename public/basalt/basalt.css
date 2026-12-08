@@ -188,3 +188,58 @@
     animation: none;
   }
 }
+
+.logo-heading {
+  margin: 1rem 0 0;
+  line-height: 0;
+}
+
+.logo-heading .logo {
+  width: min(100%, 34rem);
+  height: auto;
+}
+
+.brand-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 0.8rem;
+}
+
+.brand-tile {
+  margin: 0;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 0.3rem;
+}
+
+.brand-tile.dark {
+  background: rgb(21 17 17 / 82%);
+}
+
+.brand-tile.light {
+  background: #f2efe9;
+}
+
+.brand-tile img {
+  width: 100%;
+  max-width: 16rem;
+  max-height: 9rem;
+  height: auto;
+  object-fit: contain;
+}
+
+.brand-tile figcaption {
+  color: var(--metal);
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.brand-tile.light figcaption {
+  color: #4a4f57;
+}
