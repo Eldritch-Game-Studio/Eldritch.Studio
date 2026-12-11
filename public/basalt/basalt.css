@@ -172,8 +172,13 @@
   text-align: center;
 }
 
+.cards.three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
 @media (max-width: 40rem) {
-  .cards {
+  .cards,
+  .cards.three {
     grid-template-columns: 1fr;
   }
 
