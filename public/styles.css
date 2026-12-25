@@ -152,7 +152,7 @@ body::before {
 
 .emblem {
   display: block;
-  width: min(70vw, 48.4375rem);
+  width: min(42vw, 17.5rem);
   height: auto;
   flex-shrink: 0;
   filter: drop-shadow(0 0 1.5rem rgb(224 38 60 / 10%));
@@ -161,7 +161,7 @@ body::before {
 .wordmark {
   z-index: 1;
   align-self: center;
-  margin-top: clamp(-5.125rem, -8vw, -2.5rem);
+  margin-top: clamp(1rem, 2vw, 1.75rem);
   text-align: center;
 }
 
@@ -420,7 +420,7 @@ h1 {
   }
 
   .emblem {
-    width: min(94vw, 31rem);
+    width: min(48vw, 14rem);
   }
 
   .wordmark {
@@ -455,7 +455,7 @@ h1 {
   }
 
   .emblem {
-    width: min(46vw, 28rem);
+    width: min(22vw, 13rem);
   }
 
   h1 {
@@ -506,9 +506,9 @@ h1 {
 }
 
 .not-found img {
-  width: min(64vw, 18rem);
+  width: min(40vw, 10rem);
   height: auto;
-  margin-bottom: -4rem;
+  margin-bottom: 1.5rem;
   opacity: 0.72;
 }
 
